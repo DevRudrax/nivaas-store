@@ -50,6 +50,8 @@ export default function CouponInput({
     <div>
       <form onSubmit={handleApply} className="flex gap-2">
         <input
+          id="coupon-code"
+          name="couponCode"
           type="text"
           value={code}
           onChange={(e) => {

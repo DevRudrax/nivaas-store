@@ -23,7 +23,7 @@ export const categories = [
     slug: "air-conditioners",
     description: "5-star inverter split ACs engineered for peak Indian summers.",
     image:
-      "https://images.unsplash.com/photo-1614631446501-abcf76949734?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=800&q=80",
     productCount: 4,
   },
   {

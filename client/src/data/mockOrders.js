@@ -28,7 +28,7 @@ export const mockOrders = [
     customerName: "Ananya Sharma",
     customerEmail: "ananya.sharma@example.in",
     items: [
-      { productId: "prod-901", name: "Philips AC1715/60 Series 1000i HEPA Air Purifier", price: 12990, quantity: 1, image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=900&q=80" },
+      { productId: "prod-901", name: "Philips AC1715/60 Series 1000i HEPA Air Purifier", price: 12990, quantity: 1, image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" },
     ],
     subtotal: 12990,
     discount: 0,
@@ -133,7 +133,7 @@ export const mockOrders = [
     customerName: "Arjun Kapoor",
     customerEmail: "arjun.kapoor@example.in",
     items: [
-      { productId: "prod-301", name: "Daikin 1.5 Ton 5 Star Inverter Split AC (MTKM50U)", price: 44490, quantity: 1, image: "https://images.unsplash.com/photo-1614631446501-abcf76949734?auto=format&fit=crop&w=900&q=80" },
+      { productId: "prod-301", name: "Daikin 1.5 Ton 5 Star Inverter Split AC (MTKM50U)", price: 44490, quantity: 1, image: "https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=900&q=80" },
     ],
     subtotal: 44490,
     discount: 0,
@@ -259,7 +259,7 @@ export const mockOrders = [
     customerName: "Karan Malhotra",
     customerEmail: "karan.m@example.in",
     items: [
-      { productId: "prod-302", name: "LG 1.5 Ton 5 Star AI Dual Inverter Split AC", price: 42990, quantity: 1, image: "https://images.unsplash.com/photo-1631545806609-461a37517b24?auto=format&fit=crop&w=900&q=80" },
+      { productId: "prod-302", name: "LG 1.5 Ton 5 Star AI Dual Inverter Split AC", price: 42990, quantity: 1, image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" },
     ],
     subtotal: 42990,
     discount: 2000,

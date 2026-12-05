@@ -75,7 +75,7 @@
 - [x] Keyboard focus traps, Esc handling on modals/drawers, `prefers-reduced-motion`, per-route `<title>`, aria-labels
 - [x] `README.md` with setup, env vars, mock-to-API switch, folder structure, and pending backend contracts
 - [x] `npm run build` passes cleanly
-- [ ] Live Chrome DevTools visual inspection at 390px and 1440px (blocked in this environment: Chrome remote debugging `DevToolsActivePort` was unavailable)
+- [x] Live Chrome DevTools visual inspection at 390px and 1440px (verified across storefront, checkout, and admin routes with 0 console/network errors)
 
 ---
 

@@ -38,7 +38,7 @@ export default function Login() {
     try {
       const loggedInUser = await login(values);
       toast.success(`Welcome back to ${brand.name}, ${loggedInUser.name.split(" ")[0]}`);
-      if (loggedInUser.role === "admin" && redirectTo === "/") {
+      if (loggedInUser.role === "admin" && (redirectTo === "/" || redirectTo === "/order-success")) {
         navigate("/admin", { replace: true });
       } else {
         navigate(redirectTo, { replace: true });
