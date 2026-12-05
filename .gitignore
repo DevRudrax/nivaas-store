@@ -2,6 +2,8 @@ node_modules/
 dist/
 dist-ssr/
 GITHUB.md
+BRAND GITHUB.md
+Online Home Appliances Frontend PRD.md
 .env
 .env.*
 !.env.example
