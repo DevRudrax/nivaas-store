@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-ssr/
+GITHUB.md
+.env
+.env.*
+!.env.example
+*.log
+*.local
+.DS_Store
+.vscode/
