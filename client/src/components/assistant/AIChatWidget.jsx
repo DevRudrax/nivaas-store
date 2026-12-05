@@ -168,6 +168,8 @@ export default function AIChatWidget() {
             className="flex items-center gap-2 border-t border-bone bg-surface p-2.5"
           >
             <input
+              id="assistant-prompt"
+              name="assistantPrompt"
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}

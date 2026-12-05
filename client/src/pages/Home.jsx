@@ -387,6 +387,8 @@ export default function Home() {
             className="flex w-full max-w-md flex-col gap-3 sm:flex-row"
           >
             <input
+              id="newsletter-email"
+              name="newsletterEmail"
               type="email"
               value={newsletterEmail}
               onChange={(e) => setNewsletterEmail(e.target.value)}

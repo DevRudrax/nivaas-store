@@ -61,7 +61,8 @@ export default function OrderSuccess() {
                     className="flex items-center justify-between gap-4 px-4 py-3 text-sm"
                   >
                     <span className="font-medium text-ink">
-                      {item.name} × {item.quantity}
+                      {item.name}{" "}
+                      <span className="whitespace-nowrap text-muted">× {item.quantity}</span>
                     </span>
                     <span className="shrink-0 font-semibold text-ink">
                       {formatCurrency(item.price * item.quantity)}

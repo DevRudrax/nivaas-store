@@ -113,6 +113,8 @@ export default function Navbar({ onOpenMobileMenu }) {
               aria-hidden="true"
             />
             <input
+              id="desktop-search"
+              name="search"
               type="search"
               value={query}
               onChange={(e) => {
@@ -258,8 +260,8 @@ export default function Navbar({ onOpenMobileMenu }) {
                     type="button"
                     onClick={() => {
                       setShowAccountMenu(false);
+                      navigate("/", { replace: true });
                       logout();
-                      navigate("/");
                     }}
                     className="flex w-full items-center gap-2 border-t border-bone px-4 py-2.5 text-left text-sm text-sale hover:bg-bg cursor-pointer"
                   >
@@ -289,6 +291,8 @@ export default function Navbar({ onOpenMobileMenu }) {
             aria-hidden="true"
           />
           <input
+            id="mobile-search"
+            name="search"
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}

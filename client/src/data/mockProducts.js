@@ -3,8 +3,8 @@ const IMG = {
   fridge2: "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=900&q=80",
   washer1: "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=900&q=80",
   washer2: "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=900&q=80",
-  ac1: "https://images.unsplash.com/photo-1614631446501-abcf76949734?auto=format&fit=crop&w=900&q=80",
-  ac2: "https://images.unsplash.com/photo-1631545806609-461a37517b24?auto=format&fit=crop&w=900&q=80",
+  ac1: "https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=900&q=80",
+  ac2: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80",
   tv1: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=80",
   tv2: "https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=900&q=80",
   kitchen1: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80",
@@ -16,7 +16,7 @@ const IMG = {
   water1: "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=80",
   water2: "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80",
   small1: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=80",
-  small2: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=900&q=80",
+  small2: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80",
 };
 
 export const mockProducts = [
